@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+static/uploads/fabrics/*
+static/uploads/products/*
+!static/uploads/fabrics/.gitkeep
+!static/uploads/products/.gitkeep
+
+venv/
